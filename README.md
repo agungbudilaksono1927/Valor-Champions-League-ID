@@ -1,2 +1,10 @@
-# Valor-Champions-League-ID
-Official website Valor Champions League
+# VCL Vercel Fix
+
+## Install
+npm install
+
+## Run
+npm run dev
+
+## Build
+npm run build
